@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge 2: Form Validation</title>
+    <link rel="stylesheet" href="style-c2.css">
+    <style>
+        /* CSS required for dynamic styling */
+        .input-error {
+            border: 2px solid red;
+        }
+        .error-message {
+            color: red;
+            font-size: 0.9em;
+            margin-top: -10px;
+            margin-bottom: 10px;
+        }
+        .success-message {
+            color: green;
+            font-weight: bold;
+        }
+        form > div {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>📝 User Registration</h1>
+
+    <form id="registration-form">
+        <div>
+            <label for="user-email">Email: </label>
+            <input type="text" id="user-email" required>
+            <div id="email-error" class="error-message" ></div>
+        </div>
+
+        <div>
+            <label for="user-password">Password:</label>
+            <input type="password" id="user-password" required>
+            <div id="password-error" class="error-message"></div>
+        </div>
+        
+        <button type="submit">Register</button>
+    </form>
+
+    <div id="form-message"></div>
+
+    <script src="index2.js"></script>
+
+</body>
+</html>

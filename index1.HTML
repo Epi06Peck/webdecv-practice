@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* Basic styling for high-price items */
+        .high-price {
+            border: 2px solid orange;
+            padding: 5px;
+            background-color: #fff8e1; /* Light yellow background */
+        }
+        #product-list > div {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .controls {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+     <h1>Product Catalog</h1>
+
+    <div class="controls">
+        <label for="search-term">Search Product Name:</label>
+        <input type="text" id="search-term" placeholder="e.g., shirt, book">
+
+        <input type="checkbox" id="in-stock-only">
+        <label for="in-stock-only">Show In-Stock Only</label>
+    </div>
+
+    <div id="product-list">
+        </div>
+    <script src = "index1.js"></script>
+</body>
+</html>
